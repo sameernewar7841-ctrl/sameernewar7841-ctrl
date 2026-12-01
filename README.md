@@ -28,6 +28,5 @@ I focus on **deterministic software verification in Python**, **client-side ML i
 
 ## Tech Stack
 
-- **Languages:** Python, TypeScript, JavaScript, SQL (SQLite / PostgreSQL), HTML5, CSS3
-- **Frameworks & Libraries:** Next.js (App Router), React, React Native / Expo, Tailwind CSS, Transformers.js, Drizzle ORM
-- **Tools & Platforms:** Git & GitHub, pytest, Web Workers, Three.js / WebGL, Lenis, Vercel
+- **Languages:** Python, C
+- **Tools & Testing:** Git & GitHub, pytest
